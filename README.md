@@ -1,13 +1,20 @@
-# Kishan Vishwakarma | Portfolio
+# Kishan Vishwakarma | DevOps Engineer
 
-DevOps-focused engineer with 5+ years of experience building and shipping backend applications in PHP and Laravel. Transitioning into DevOps / Cloud Engineering with hands-on end-to-end projects:
-• Containerization & CI/CD: Hardened a PHP-FPM + MySQL 8.4 stack with multi-stage non-root Dockerfiles, Nginx reverse proxy, and isolated internal Docker networking. Automated PHP linting, MySQL smoke tests, Trivy scans, Nginx validation, and immutable SHA-tagged image publishing to GHCR via GitHub Actions.
-• Reliability & Observability: Built automated mysqldump backup/restore workflows, health-gated deploy/rollback scripts, and Prometheus + Node Exporter monitoring; verified DB outage/recovery drills (503 → 200).
-• Backend & Production Context: Strong foundation in REST APIs, databases (MySQL, PostgreSQL, MongoDB, Redis), Linux, and debugging production issues.
-Tools: Docker, Docker Compose, GitHub Actions, Nginx, Prometheus, Grafana, Linux, Bash, Python, Git, Terraform (basics), AWS (basics).
+DevOps-focused engineer with 5+ years of software development experience (PHP, Laravel), based in New Delhi.
+
+## DevOps projects
+- **Containerized Laravel API with CI/CD:** Docker Compose, MySQL, Redis, GitHub Actions
+- **AWS infrastructure with Terraform:** VPC, EC2, RDS, S3, IAM
+- **Kubernetes monitoring stack:** Minikube, Prometheus, Grafana
+
+## Skills
+AWS, Docker, Kubernetes (Minikube), Terraform, GitHub Actions, Prometheus, Grafana, Linux, Bash, Python, PHP, Laravel, MySQL, PostgreSQL, MongoDB, Redis
+
+## Freelance
+PHP/Laravel customization, Python automation, REST APIs, Docker and deployment setup.
 
 ## Contact
-Open to: DevOps / Cloud Engineer roles in Delhi NCR (Noida, Gurgaon, Delhi).
-GitHub: github.com/kishanprompt | Email: kishan.prompt@gmail.com | Phone: +91 96951 16238
+Open to DevOps / Cloud Engineer roles in Delhi NCR and freelance projects.
+Email: kishan.prompt@gmail.com | Phone: +91 96951 16238 | [LinkedIn](https://www.linkedin.com/in/kishan-vishwakarma)
 
-Live site: https://kishan-vishwakarma.github.io
+Live site: https://kishanprompt.github.io/
